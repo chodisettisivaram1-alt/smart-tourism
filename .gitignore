@@ -3,3 +3,5 @@ tourism/node_modules
 backend/node_modules
 backend/tourism.db
 .env
+dist
+build
