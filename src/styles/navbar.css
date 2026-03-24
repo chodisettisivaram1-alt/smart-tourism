@@ -1,0 +1,45 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 40px;
+background:#1b5e20;
+color:white;
+}
+
+.brand{
+font-size:24px;
+font-weight:bold;
+}
+
+.nav-menu{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+.nav-menu li{
+cursor:pointer;
+}
+
+.nav-menu li:hover{
+color:#81c784;
+}
+
+.buttons button{
+margin-left:10px;
+padding:8px 16px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.login{
+background:white;
+color:#1b5e20;
+}
+
+.signup{
+background:#4caf50;
+color:white;
+}
